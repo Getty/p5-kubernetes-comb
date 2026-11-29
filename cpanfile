@@ -1,5 +1,5 @@
 requires 'Future';
-requires 'IO::K8s', '1.112';
+requires 'IO::K8s', '1.113';
 requires 'JSON::MaybeXS';
 requires 'Kubernetes::REST', '1.111';
 requires 'Module::Runtime';
