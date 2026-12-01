@@ -1,6 +1,6 @@
 package Kubernetes::Comb::Role::Upstream;
 # ABSTRACT: What a Comb borrows its service from instead of running it
-our $VERSION = '0.003';
+our $VERSION = '0.004';
 
 use Moo::Role;
 

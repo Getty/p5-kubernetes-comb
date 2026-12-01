@@ -1,6 +1,6 @@
 package Kubernetes::Comb::Static;
 # ABSTRACT: A Comb whose manifests are .pk8s and YAML files
-our $VERSION = '0.003';
+our $VERSION = '0.004';
 
 use Moo;
 extends 'Kubernetes::Comb';

@@ -1,5 +1,7 @@
 Revision history for Kubernetes-Comb
 
+{{$NEXT}}
+
 0.003     2026-12-01 15:56:50Z
 
  - Requires IO::K8s 1.113 and Kubernetes::REST 1.113. IO::K8s 1.109

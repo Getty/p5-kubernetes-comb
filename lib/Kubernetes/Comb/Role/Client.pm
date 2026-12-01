@@ -1,6 +1,6 @@
 package Kubernetes::Comb::Role::Client;
 # ABSTRACT: The Kubernetes client surface a Comb works through
-our $VERSION = '0.003';
+our $VERSION = '0.004';
 
 use Moo::Role;
 

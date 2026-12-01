@@ -1,6 +1,6 @@
 package Kubernetes::Comb::Upstream::K8s;
 # ABSTRACT: Borrow a Comb's service from its peer Comb in another kube context
-our $VERSION = '0.003';
+our $VERSION = '0.004';
 
 use Moo;
 with 'Kubernetes::Comb::Role::Upstream';
