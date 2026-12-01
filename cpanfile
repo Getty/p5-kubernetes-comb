@@ -1,7 +1,7 @@
 requires 'Future';
 requires 'IO::K8s', '1.113';
 requires 'JSON::MaybeXS';
-requires 'Kubernetes::REST', '1.111';
+requires 'Kubernetes::REST', '1.113';
 requires 'Module::Runtime';
 requires 'Moo';
 requires 'namespace::autoclean';
