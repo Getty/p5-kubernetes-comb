@@ -1,7 +1,7 @@
 requires 'Future';
-requires 'IO::K8s', '1.113';
+requires 'IO::K8s', '1.114';
 requires 'JSON::MaybeXS';
-requires 'Kubernetes::REST', '1.113';
+requires 'Kubernetes::REST', '1.114';
 requires 'Module::Runtime';
 requires 'Moo';
 requires 'namespace::autoclean';
@@ -10,7 +10,7 @@ requires 'Types::Common::Numeric';
 requires 'Types::Standard';
 recommends 'Future::AsyncAwait';
 recommends 'IO::Async';
-recommends 'Net::Async::Kubernetes', '0.013';
+recommends 'Net::Async::Kubernetes', '0.014';
 
 on test => sub {
   requires 'Test::More';

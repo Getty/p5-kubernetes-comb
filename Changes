@@ -1,6 +1,8 @@
 Revision history for Kubernetes-Comb
 
 {{$NEXT}}
+  - Requires IO::K8s 1.114 and Kubernetes::REST 1.114. Recommends
+    Net::Async::Kubernetes 0.014.
 
 0.003     2026-12-01 15:56:50Z
 
