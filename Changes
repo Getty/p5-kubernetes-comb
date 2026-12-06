@@ -1,6 +1,7 @@
 Revision history for Kubernetes-Comb
 
 {{$NEXT}}
+  - Requires Digest::SHA, which the module uses; perl ships it from 5.9.3 on.
   - Requires IO::K8s 1.114 and Kubernetes::REST 1.115. Recommends
     Net::Async::Kubernetes 0.014.
 
