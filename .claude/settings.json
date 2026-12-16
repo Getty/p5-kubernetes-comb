@@ -1,7 +1,6 @@
 {
   "enabledPlugins": {
     "skilletor@getty": true,
-    "loadguard@getty": true,
     "superpowers@claude-plugins-official": true,
     "ruler@getty": true
   },
