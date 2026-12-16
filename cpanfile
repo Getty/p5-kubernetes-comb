@@ -1,3 +1,4 @@
+requires 'perl', '5.036';
 requires 'Digest::SHA';
 requires 'Future';
 requires 'IO::K8s', '1.114';
