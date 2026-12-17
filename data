@@ -1,0 +1,23 @@
+{"action":"move","agent":"offen-2610","detail":"in-progress","task_id":21,"ts":"2026-10-25T02:32:09Z"}
+{"action":"edit","agent":"offen-2610","detail":"in-progress","task_id":21,"ts":"2026-10-25T02:35:32Z"}
+{"action":"edit","agent":"offen-2610","detail":"in-progress","task_id":21,"ts":"2026-10-25T02:36:00Z"}
+{"action":"edit","agent":"offen-2610","detail":"in-progress","task_id":21,"ts":"2026-10-25T02:36:04Z"}
+{"action":"move","agent":"offen-2610","detail":"review","task_id":21,"ts":"2026-10-25T02:36:09Z"}
+{"action":"move","agent":"offen-2610","detail":"done","task_id":21,"ts":"2026-10-25T02:37:40Z"}
+{"action":"move","agent":"offen-2610","detail":"done","task_id":22,"ts":"2026-10-25T02:37:46Z"}
+{"action":"edit","agent":"p5-kubernetes-comb","detail":"backlog","task_id":18,"ts":"2026-10-30T22:07:39Z"}
+{"action":"move","agent":"p5-kubernetes-comb","detail":"done","task_id":18,"ts":"2026-10-30T22:07:44Z"}
+{"action":"create","agent":"Torsten Raudssus","detail":"todo","task_id":23,"ts":"2026-12-16T23:18:28Z"}
+{"action":"move","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:19:31Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:23:49Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:25:35Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:25:40Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:25:59Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:26:04Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:26:28Z"}
+{"action":"edit","agent":"p5-kubernetes-comb-fzq","detail":"in-progress","task_id":23,"ts":"2026-12-16T23:33:50Z"}
+{"action":"handoff","agent":"p5-kubernetes-comb-fzq","detail":"review","task_id":23,"ts":"2026-12-16T23:50:23Z"}
+{"action":"move","agent":"k23-minimum-perl","detail":"review","task_id":23,"ts":"2026-12-16T23:51:32Z"}
+{"action":"edit","agent":"k23-minimum-perl","detail":"review","task_id":23,"ts":"2026-12-16T23:52:14Z"}
+{"action":"edit","agent":"k23-minimum-perl","detail":"review","task_id":23,"ts":"2026-12-17T00:12:15Z"}
+{"action":"move","agent":"k23-minimum-perl","detail":"done","task_id":23,"ts":"2026-12-17T00:12:22Z"}
