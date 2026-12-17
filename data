@@ -1,0 +1,35 @@
+---
+claimed_at: 2026-12-17T00:12:15Z
+claimed_by: k23-minimum-perl
+class: standard
+completed: 2026-12-17T00:12:21Z
+created: 2026-12-16T23:18:28Z
+id: 23
+priority: high
+started: 2026-12-17T00:12:21Z
+status: done
+tags:
+- perl-policy
+- minimum-perl
+- size-S
+title: Mindest-Perl 5.036 in cpanfile und META festhalten
+updated: 2026-12-17T00:12:21Z
+---
+
+Übergabe aus perl-developer fleet-perl-policy. Bewusster Boden Perl 5.36 aus gepflegter .github/workflows/ci.yml:23; kanonisches cpanfile/META-Literal 5.036. Ziel: erste top-level Runtime-Zeile requires perl 5.036, sonst keine Requirement-Änderung; volle Tests, dzil build META exakt 5.036 und Hub-Smoke mit --perl 5.36. Bei Rot blockieren statt anheben. Isolierter Policy-Gate 0, Review, Release-Manager-Commit/main-Push. Keine Tags/Releases.
+
+2026-12-16 23:23 Pre-flight: Scope auf eine erste Top-Level-cpanfile-Zeile festgelegt; SPEC §13 bestätigt cpanfile als Prerequisite-Quelle. Isolierte Worktree und unabhängiger Policy-Gate 0 laufen vor Implementation.
+
+2026-12-16 23:25 Policy-Gate 0: BLOCK. Sollwert, Umfang und rote Vorprüfung sind korrekt; es gibt jedoch keinen dokumentierten Hub-Smoke-Aufruf mit --perl 5.36 im Repository. Keine Quelländerung gestartet; Commit und Push gesperrt.
+
+2026-12-16 23:26 Blocker aufgelöst: Hub-Smoke ist  im Fleet-Hub nach lokalem Release-Manager-Commit und vor Remote-Push. Der Hub testet den lokal fast-forwardten sauberen Hauptcheckout.
+
+2026-12-16 23:26 Korrektur zur vorigen Notiz: Der kanonische Hub-Smoke lautet bin/smoke --rebuild --perl 5.36 p5-kubernetes-comb und wird ausschließlich im Fleet-Hub nach lokalem Release-Manager-Commit sowie vor Remote-Push ausgeführt. Der Versuch in dieser Notiz startete keinen Smoke.
+
+2026-12-16 23:33 Implementation: cpanfile enthält jetzt ausschließlich die geforderte erste Perl-Requirement-Zeile. Fokussierter Red/Green-Check, prove -lr t/, dzil test, dzil build und beide META-Prüfungen sind laut Bericht grün; unabhängiger Review mit erneuter lokaler Prüfmatrix läuft. Hub-Smoke bleibt bis nach lokalem Commit ausgesetzt.
+
+2026-12-16 23:50 Review vollständig grün: Policy-Gate, Task-Review, finaler Whole-Branch-Review und abschließende prove/dzil-Suite. Kandidat: ausschließlich cpanfile:1, 5.036. Bitte lokalen Commit erstellen; Hub-Smoke und main-Push folgen nur bei Grün.
+
+2026-12-16 23:52 Release-manager local commit 58642a6 (cpanfile: declare Perl 5.036 minimum). Candidate and complete staged diff reviewed; prior local checks recorded green: prove -lr t/, dzil test, dzil build, and META 5.036 checks. Card remains in review pending Fleet-Hub smoke bin/smoke --rebuild --perl 5.36 p5-kubernetes-comb before any main push.
+
+2026-12-17 00:12 Fleet-Hub smoke PASS: bin/smoke --rebuild --perl 5.36 p5-kubernetes-comb. Commit 58642a6 was pushed to origin/main; independently verified origin/main resolves to 58642a6e21d3f699922d359e67710be3443badf1. No tag or release created.
